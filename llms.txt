@@ -1,5 +1,5 @@
 # CheckNumber Amazon Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Amazon Number Checker API processes uploaded files asynchronously. This guide covers Number Checker, Email Checker. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [amazon](https://docs.checknumber.ai/amazon-bulk-number-checker)
